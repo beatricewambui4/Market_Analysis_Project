@@ -8,8 +8,6 @@ An interactive business intelligence project analyzing marketing spend, campaign
 
 ![Marketing Performance Analysis Dashboard](Images/Market_Analysis_Dashboard.jpg)
 
-*Power BI dashboard providing an overview of marketing KPIs, channel performance, campaign ROI, audience segments, and conversion metrics.*
-
 ## 📌 Project Overview
 
 Marketing teams invest in different channels and campaign types to reach audiences, generate conversions, and achieve business objectives. Understanding how these activities perform is essential for evaluating marketing effectiveness and making informed budget decisions.
@@ -36,94 +34,6 @@ The project explores the following business questions:
 * **DAX:** KPI calculations and analytical measures, where applicable.
 * **Data analysis:** Campaign comparisons, audience segmentation, and performance evaluation.
 
-Additional tools should be listed only where they were genuinely used in the project.
-
-## 📈 Key Performance Indicators
-
-| KPI                |                         Reported Value |
-| ------------------ | -------------------------------------: |
-| Total Amount Spent |                Approximately 1 billion |
-| Total Campaigns    |                     Approximately 116K |
-| Average ROI        |                                   5.00 |
-| Conversion Rate    | 0.08 (8% if expressed as a proportion) |
-
-*Note: These are the reported dashboard values. The underlying data, units, aggregation methods, and measure definitions should be validated before drawing financial conclusions.*
-
-The dashboard also presents channel-level campaign counts, spending, ROI, click-through rate (CTR), cost per click (CPC), and average conversion rate.
-
-## 🔍 Dashboard Features
-
-### 1. Marketing KPI Overview
-
-Summarizes marketing expenditure, campaign volume, average ROI, and conversion rate.
-
-### 2. Target Audience Performance
-
-Compares campaign activity and performance across audience groups, including men aged 18–24, men aged 25–34, women aged 25–34, women aged 35–44, and all-age audiences.
-
-### 3. Marketing Spend by Channel
-
-Visualizes spending distribution across Email, Instagram, Website, Google Ads, YouTube, and Facebook.
-
-### 4. ROI by Marketing Channel
-
-Enables comparisons of reported ROI across channels to investigate differences in campaign performance.
-
-### 5. Campaign Type Performance
-
-Compares reported ROI across Influencer, Display, Search, Social Media, and Email campaigns.
-
-### 6. Channel Performance Summary
-
-Provides a detailed comparison of campaign counts, spending, ROI, CTR, CPC, and average conversion rate.
-
-### 7. Campaign Performance by Audience
-
-Supports comparisons of campaign activity, expenditure, ROI, and conversion rates across target audience groups.
-
-### 8. ROI Distribution
-
-Visualizes reported ROI across campaign types to help examine differences in campaign outcomes.
-
-### 9. Interactive Filters
-
-Allows users to explore the dashboard by date, marketing channel, target audience, customer segment, and location.
-
-## 🧠 Analytical Approach
-
-The project uses summary KPIs, comparative visualizations, detailed performance tables, and interactive filters to explore marketing performance.
-
-The analysis involves:
-
-1. Reviewing overall campaign activity and marketing expenditure.
-2. Comparing performance metrics across marketing channels.
-3. Examining differences between target audience segments.
-4. Comparing reported ROI across channels and campaign types.
-5. Investigating performance across dates, locations, and customer segments.
-6. Identifying patterns that may warrant further analysis and validation.
-
-## 💡 Business Value
-
-The dashboard provides a consolidated view of marketing performance that can help stakeholders:
-
-* Monitor campaign activity and expenditure.
-* Compare channel-level performance.
-* Investigate differences in audience engagement and conversion.
-* Identify campaign types for further evaluation.
-* Explore performance patterns across locations and time periods.
-* Support more evidence-based campaign planning and budget discussions.
-
-The dashboard supports investigation and decision-making; it does not independently establish causation or guarantee future campaign results.
-
-## 🚀 Recommendations for Further Analysis
-
-1. **Evaluate channel efficiency:** Compare ROI alongside spending, conversion volume, and acquisition costs before making budget changes.
-2. **Investigate audience performance:** Examine conversion rates and conversion counts across audience segments.
-3. **Validate ROI calculations:** Confirm the ROI formula, aggregation method, and whether the displayed figure is a ratio, percentage, or another measure.
-4. **Explore conversion performance:** Investigate the reported conversion rate of 0.08 and compare performance across channels and campaign types.
-5. **Analyze trends over time:** Use the date filter to investigate seasonality and changes in campaign effectiveness.
-6. **Test campaign strategies:** Use controlled experiments where practical to validate potential improvements before scaling marketing spend.
-
 ## 🧰 Skills Demonstrated
 
 * Power BI dashboard development
@@ -134,6 +44,69 @@ The dashboard supports investigation and decision-making; it does not independen
 * Comparative analysis
 * Business intelligence reporting
 * Translating analytical findings into business recommendations
+
+
+## 📈 Key Performance Indicators
+
+| KPI                |                         Reported Value |
+| ------------------ | -------------------------------------: |
+| Total Amount Spent |                Approximately 1 billion |
+| Total Campaigns    |                     Approximately 116K |
+| Average ROI        |                                   5.00 |
+| Conversion Rate    | 0.08 (8% if expressed as a proportion) |
+
+
+## 🔍 Dashboard Analysis and Visualizations
+
+
+### 1. Target Audience Performance Analysis
+
+![Target Audience Performance](Images/Target_Performance.PNG)
+
+This visualization compares reported performance across five target audience groups. Men aged 25–34 record the highest displayed value of 117,049, followed by men aged 18–24 at 116,835. Women aged 35–44 record the lowest value at 115,183. The comparison highlights differences in the reported performance metric across audience segments.
+
+### 3. Marketing Spend Distribution by Channel
+
+![Marketing Spend by Channel](Images/Images\Spend_by_Channel.PNG)
+
+This visualization examines how marketing expenditure is distributed across six channels: Email, Instagram, Website, Google Ads, YouTube, and Facebook. Email accounts for the largest share of spending at 16.85%, while Facebook records the smallest share at 16.37%. The relatively balanced distribution indicates that marketing expenditure is spread fairly evenly across the channels.
+
+### 4. ROI Performance by Marketing Channel
+
+![ROI by Marketing Channel](Images/ROI by Channel.PNG)
+
+This visualization compares reported ROI across the six marketing channels. Email records the highest displayed ROI of 97,671, followed by Website at 97,404 and Instagram at 96,957. Facebook records the lowest value at 95,124. These differences provide a basis for investigating variations in reported returns across marketing channels.
+
+### 5. Top-Performing Campaign Types by ROI
+
+![Campaign Type Performance](Images/Top_Performing_Campaign_Types_by_RoI.PNG)
+
+This visualization compares reported ROI across five campaign types: Influencer, Display, Search, Social Media, and Email. Influencer campaigns record the highest displayed value of 117,258, followed by Display at 116,482. Email campaigns record the lowest value at 115,253. The results highlight differences in reported ROI across campaign types.
+
+### 6. Channel Performance Summary
+
+![Channel Performance Summary](Images/Channel_Performance.PNG.png)
+
+This table provides a detailed comparison of marketing channels using total campaigns, marketing expenditure, reported ROI, click-through rate (CTR), cost per click (CPC), and average conversion rate. Across all channels, the analysis records 116,071 campaigns and total expenditure of 1,452,310,206. The table enables a more detailed assessment of channel-level performance beyond the headline KPIs.
+
+### 7. Campaign Performance by Target Audience
+
+![Campaign Performance by Audience](Images/Campaign_Performance_by_Audience.png)
+
+This visualization provides a detailed comparison of campaign activity across target audience groups, incorporating total campaigns, marketing expenditure, reported ROI, and conversion rates. All Ages records the highest campaign volume at 23,180, while Men aged 25–34 records the highest displayed ROI of 117,048.88. The reported conversion rate remains at 0.08 across all audience groups.
+
+### 8. ROI Distribution by Campaign Type
+
+![ROI Distribution](Images/ROI by Distribution.PNG)
+
+This visualization illustrates the percentage distribution of reported ROI across five campaign types. Influencer campaigns account for the largest share at 20.20%, followed by Display at 20.06% and Search at 20.04%. Social Media and Email each account for 19.85%. The distribution shows a relatively balanced contribution across campaign types.
+
+
+## Conclusion
+
+The Marketing Performance Analysis Dashboard demonstrates how Power BI can consolidate campaign metrics into an interactive report for exploring expenditure, campaign activity, audience performance, and reported ROI.
+
+By combining visual analysis with business-focused questions, this project provides a foundation for investigating marketing effectiveness and making more informed campaign planning decisions.
 
 ## 📁 Project Structure
 
@@ -149,8 +122,6 @@ Market_Analysis_Project/
 └── Sample_Dataset.csv
 ```
 
-*The structure above reflects the project files. Keep the documentation aligned with the actual contents of the repository.*
-
 ## 👩‍💻 Author
 
 **Beatrice Wambui**
@@ -160,8 +131,4 @@ Data Analyst | Turning Data Into Actionable Insights
 * [GitHub Profile](https://github.com/beatricewambui4)
 * [Marketing Performance Analysis Repository](https://github.com/beatricewambui4/Market_Analysis_Project)
 
-## Conclusion
 
-The Marketing Performance Analysis Dashboard demonstrates how Power BI can consolidate campaign metrics into an interactive report for exploring expenditure, campaign activity, audience performance, and reported ROI.
-
-By combining visual analysis with business-focused questions, this project provides a foundation for investigating marketing effectiveness and making more informed campaign planning decisions.
